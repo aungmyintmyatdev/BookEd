@@ -16,3 +16,4 @@ Markdown
 ## Tech Stack
 * **Framework:** Flutter (Dart)
 * **Platform:** Android (`arm64-v8a` / Release APK)
+© 2026 Nway Yeik (နွေရိပ်). All rights reserved.

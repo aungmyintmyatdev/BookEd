@@ -24,7 +24,7 @@
 #### 1. Discover & Browse
 | Home | Search | View Book Info |
 | :---: | :---: | :---: |
-| ![Home](screenshots/home.png) | ![Search](screenshots/search.png) | ![View Book Info](screenshots/book-info.png) |
+| ![Home](screenshots/home.png) | ![Search](screenshots/search.png) | ![View Book Info](book-info.png) |
 
 #### 2. Offline & Favourites
 | Download for Offline | Favourite |

@@ -8,7 +8,7 @@ Founder of **KasarKwin Studio**
 ###  Projects & Initiatives
 -  **နွေရိပ် (Nway Yeik)** — Cross-platform Myanmar novel and poetry reading app built with Flutter & SQL, featuring Offline Mode (Android & Windows builds releasing end of December; Google Play Store & Apple Ecosystem coming soon).
 
-Github 
+Github releases: https://github.com/aungmyintmyatdev/Nway-Yeik-/releases/tag/nway-yeik
 
 --
 

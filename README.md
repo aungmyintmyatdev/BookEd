@@ -13,7 +13,6 @@
 | **Google Play Store** | ⏳ Coming Soon | Planned after initial rollout |
 | **Apple Ecosystem (iOS / macOS)** | ⏳ Coming Soon | Planned for future release |
 
-> **Availability:** Android နှင့် Windows ဗားရှင်းများကို ဒီဇင်ဘာလကုန်တွင် [GitHub Releases](https://github.com/aungmyintmyatdev/Nway-Yeik-/releases) မှတစ်ဆင့် ရယူနိုင်မည် ဖြစ်ပါသည်။
 
 ---
 

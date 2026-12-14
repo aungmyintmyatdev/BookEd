@@ -8,7 +8,7 @@
 
 | Platform | Status | Notes |
 | :--- | :--- | :--- |
-| **Android (APK)** | ⏳ Available End of Dec | Releasing at the end of December |
+| **Android (APK)** | Beta | Can install it on Telegram|
 | **Windows (PC)** | ⏳ Available End of Dec | Releasing at the end of December |
 | **Google Play Store** | ⏳ Coming Soon | Planned after initial rollout |
 | **Apple Ecosystem (iOS / macOS)** | ⏳ Coming Soon | Planned for future release |

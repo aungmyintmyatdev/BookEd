@@ -17,11 +17,28 @@
 
 ---
 
+### 🖼️ App Preview (Device Frames)
+
+> *Preview screens from the upcoming December end release (Android & Windows). Android and Windows builds will be available by the end of December, with Google Play Store and Apple Ecosystem (iOS / macOS) coming soon.*
+
+#### 1. Discover & Browse
+| Home | Search | View Book Info |
+| :---: | :---: | :---: |
+| ![Home](screenshots/home.png) | ![Search](screenshots/search.png) | ![View Book Info](screenshots/book-info.png) |
+
+#### 2. Offline & Favourites
+| Download for Offline | Favourite |
+| :---: | :---: |
+| ![Download for Offline](screenshots/offline-download.png) | ![Favourite](screenshots/favourite.png) |
+
+---
+
 ### ✨ အဓိက ပါဝင်သော Feature များ
-- **Novels & Poems:** မြန်မာဝတ္ထုများနှင့် ကဗျာများကို အမျိုးအစားခွဲ၍ ရှာဖွေဖတ်ရှုနိုင်ခြင်း
-- **Offline Mode:** အင်တာနက်မရှိချိန်တွင်ပါ ဖတ်ရှုနိုင်ရန် ကြိုတင် Download သိမ်းဆည်းထားနိုင်ခြင်း
-- **Authors & Creators:** ကလောင်ရှင်များ၏ လက်ရာများကို စုစည်းဖတ်ရှုနိုင်ခြင်း
-- **Search & Favorites:** စာအုပ်အမည်ဖြင့် အမြန်ရှာဖွေနိုင်ခြင်းနှင့် နှစ်သက်ရာ စာအုပ်များကို သိမ်းဆည်းထားနိုင်ခြင်း
+- **Home:** စာအုပ်များနှင့် ကဗျာများကို အမျိုးအစားခွဲ၍ အလွယ်တကူ ကြည့်ရှုနိုင်ခြင်း
+- **Search:** စာအုပ်အမည်နှင့် အကြောင်းအရာများကို လျင်မြန်စွာ ရှာဖွေနိုင်ခြင်း
+- **View Book Info:** စာအုပ်အသေးစိတ် အချက်အလက်များကို ကြည့်ရှုနိုင်ခြင်း
+- **Download for Offline:** အင်တာနက်မရှိချိန်တွင်ပါ ဖတ်ရှုနိုင်ရန် ကြိုတင် Download သိမ်းဆည်းထားနိုင်ခြင်း
+- **Favourite:** မိမိနှစ်သက်ရာ စာအုပ်များကို Favourite အဖြစ် သိမ်းဆည်းထားနိုင်ခြင်း
 - **Customization:** Display Name ပြင်ဆင်နိုင်ခြင်း၊ Light / Dark Mode ပြောင်းလဲနိုင်ခြင်းနှင့် မြန်မာ / English ဘာသာစကား ရွေးချယ်နိုင်ခြင်း
 
 ---

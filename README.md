@@ -29,7 +29,7 @@
 #### 2. Offline & Favourites
 | Download for Offline | Favourite |
 | :---: | :---: |
-| ![Download for Offline](offline-download.png) | ![Favourite](screenshots/favourite.png) |
+| ![Download for Offline](offline-download.png) | ![Favourite](favourite.png) |
 
 ---
 
